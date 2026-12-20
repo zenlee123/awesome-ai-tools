@@ -3544,6 +3544,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 
 34. [Wordtune Read](https://www.wordtune.com/read) 👉 Wordtune Read is an AI reader that summarizes long documents so you can understand more, faster.
 
+35. [ReMynd](https://remyndai.com) 👉 macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
+
 ## 19. <a name='MusicLyrics'></a>🎹 Music & Lyrics
 
 1. [AI Lyrics Generator](https://theselyricsdonotexist.com/) 👉 Generate your own song lyrics for any topic, also choose lyrics genre and lyrics mood
